@@ -1,6 +1,6 @@
 # Strategy brief: week of 7–13 Dec 2026
 
-Sun 6 Dec 2026, Growth Strategist. The daily rhythm is unchanged: one auto-published post a day, PUSH and TEST alternating, and 3+ pitch posts a week.
+Sun 6 Dec 2026, Growth Strategist. Daily rhythm unchanged.
 
 ## This week's angle
 
@@ -21,7 +21,7 @@ Sun 6 Dec 2026, Growth Strategist. The daily rhythm is unchanged: one auto-publi
 
 ## Formats to carry it
 
-**Trend first:** the format comes from Monday's research. The angle only sets the topic. If no trend fits, keep the trend and use another real pain.
+**Trend first:** the format comes from Monday's research. If none fits, keep the trend and use another pain.
 
 Last week's trends still fit:
 - "Teacher, don't be angry" (Proven): Dave sweet-talks his eval budget.
