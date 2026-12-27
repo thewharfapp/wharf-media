@@ -1,48 +1,47 @@
-# Strategy brief: week of 21–27 Dec 2026
+# Strategy brief: week of 28 Dec 2026 – 3 Jan 2027
 
-Sun 20 Dec 2026, Growth Strategist. Daily rhythm unchanged.
+Sun 27 Dec 2026, Growth Strategist.
 
 ## This week's angle
 
-**Log it the same day.** Time, size, a chart screenshot and the rule you checked, on every trade. Weeks later, memory is all you have; a same-day record means you know your own numbers.
+**The one mistake to leave in 2026.** New Year week, traders look back. Tag every losing trade with one mistake, total them, fix the biggest first.
 
 ## Who it's for (job + awareness level)
 
-- **Job:** "When I look back at my trading, I want a dated record of each trade, so I know my own numbers instead of guessing."
+- **Job:** "When I look back at a losing stretch, I want to see which mistake cost me most, so I fix one thing."
 - **Awareness:** problem aware. Pitch days: solution aware.
 
 ## Hooks to use
 
-Scenario numbers carry "Example" on screen and in the caption.
-1. "Screenshot it the day you take it. Not weeks later."
-2. "What was your biggest position size across your last 50 trades?"
-3. "Could you show how you traded last Tuesday?"
-4. "Which of your own rules did you break most last month?"
-5. "One planned loss. Three revenge trades. Double size. 17 minutes." (Example)
+1. "The first loss wasn't the problem. The next three trades were."
+2. "Sizing up to get back to even? Leave it in 2026."
+3. "Was your most expensive trade this year even in your plan?"
+4. "Tag every losing trade with one mistake. Fix the biggest first."
 
 ## Formats to carry it
 
-Trend first: Monday's research picks the trends; the angle is the topic inside them, never the format. Still usable from 15 Dec: **"Today's trades" timelapse** (unused; a sped-up journal, a label per trade, no P&L), **"Breaking news" POV** (Proven), **"Before you [milestone], do these 4"** (four beats = four things to log).
+Trend first: Monday's research picks the trends and they win; the angle is the topic inside them. From the 21 Dec research: **"Not my ___"** ("Not my revenge size"), **"Your ___ needs an upgrade"** ("Your 2026 review needs an upgrade"), **deadpan 6s relatable clip** (the third trade after a loss).
 
 ## Post asks
 
-1. **The same-day habit (PUSH):** put "the four things to log the day you trade: time, size, screenshot, the rule you checked" inside a proven trend, as Prop rules in 20 seconds #5. Caption turn: "The Wharf puts it on every trade: chart screenshot, notes, mistake tags and rule checks. Free plan: 20 screenshots, 30 days of stats." App shots say "Sample data shown". **Measure:** IG avg watch and IG (saves + shares) per 1,000 views vs the last 4.
-2. **Know your biggest size, made to save (TEST):** one number every prop trader should know: your largest position size across your last 50 trades, and your average (Example: largest 0.45 lots, average 0.30). End with "Save this." **Measure:** IG (saves + shares) per 1,000 views vs the last 4.
+1. **The one mistake to leave in 2026 (PUSH):** put "tag every losing trade with one mistake, total them, fix the biggest first" inside a rising trend (hooks 1, 2 or 4). Payoff: a real journal trade with a mistake tag and rule check, "Sample data shown". Not the Analytics mistakes panel (featured 27 Dec) before 10 Jan. **Measure:** IG (saves + shares) per 1,000 views and comments per 1,000 views vs the last 4.
+2. **Was this trade in your plan? (TEST):** unplanned trades are often the expensive ones (hook 3). End on a one-word comment prompt ("Comment PLAN or NOT"). No product payoff needed. **Measure:** TikTok views and IG 3-second view rate vs the last 4.
 
 ## Call to action
 
-- **Everything:** "Log your first trade free at thewharf.app. Manual entry, 1 prop account tracked."
-- **Pitch posts (3):** "Journal, charts, replay, backtester and prop rules. One app. Free plan to start: thewharf.app"
+- **Everything:** "Tag one mistake on every trade. Start free, link in bio." Free plan: 20 screenshots, 30 days of stats, 1 prop account tracked.
+- **Pitch posts (3):** "Your trading tools shouldn't cost more than your trading." Backup: "Less than one journal subscription, and the journal is only part of it."
 
 ## Avoid
 
-- Dispute framing: no "they", no one asking for proof, no "wins disputes" or "protects your payout".
-- Firm, broker or platform names, logos, rulebook wording or dashboards.
-- Real or implied results (payouts, passes, P&L); time claims for logging.
-- Calling auto-sync, charts, replay or strategy search free; AI reviews or the AI Trading Agent.
+- Dollar totals for mistakes unless marked "Example" and "Sample data shown".
+- "Fix this and pass" or any promised outcome. Say "fix one thing".
+- "Most traders lose because…" claims or invented stats.
+- Firm, broker or platform names, logos or dashboards.
+- Calling auto-sync, charts, replay, strategy search or Wrapped free; AI reviews or the AI Trading Agent.
 
 ## Experiments the content team affects
 
-- **One-number posts (to 27 Dec):** does a useful number earn saves? Post ask 2 is entry two.
-- **Same-day logging angle (21 Dec–3 Jan):** do posts about logging trades bring people who actually log one?
-- **URL end card + one CTA:** now standard on every post.
+- **Mistake-cost angle, tool as payoff (28 Dec–10 Jan):** do posts ending on a real journal screen earn more saves and shares than habit tips? Post ask 1 is the main entry.
+- **One-number save posts:** finished. Shown tools earned the saves, not "Save this" lines.
+- **Same-day logging angle:** finished. Keep logging tips as one beat inside a story.
